@@ -1,12 +1,37 @@
-## Hi, my name is Jonathan 👋
+## Hi, my name is Jonathan! 👋
 
-I am currently studying Computer Science at Umeå University!
+Master of Science in Computing Science and Engineering student at Umeå University.
 
-A little about me:
+I'm passionate about Artificial Intelligence and  Cyber security. I thrive in collaborative environments and enjoy turning theoretical computer science concepts into practical, real-world software.
 
-- 🔭 I’m currently working on personal projects
-- 🌱 I’m currently learning more about artificial intelligence and machine learning!
-- 📫 How to reach me: jondav03@gmail.com
+Currently
 
-Languages:
-- C, Python, Java, JavaScript
+Pursuing a Master of Science in Computing Science and Engineering (Civilingenjör) at Umeå University (Expected graduation: June 2029)
+
+Looking for a summer internship
+
+Tech Stack & Tools
+
+Languages: C, Java, Python, JavaScript, SQL, HTML, CSS
+
+System & Tools: Linux/Unix, Git, GitHub, VS Code, LaTeX
+
+Libraries & Focus: POSIX Threads, Scikit-learn, Data Structures & Algorithms
+
+Projects
+
+mdu — Multithreaded clone of the Unix du utility using POSIX threads, mutexes, and condition variables. C
+
+huffman — Lossless file compression and decompression tool implementing Huffman coding with custom priority queues and binary trees. C
+
+ml-image-classifier — Machine learning image classifier benchmarking k-NN and MLP neural networks on the Fashion-MNIST dataset. Python
+
+Contact Me
+
+I'm always open to summer internships, collaborations, and interesting software projects.
+
+Email: jondav03@gmail.com
+
+Website: jonathandavidsson.github.io
+
+LinkedIn: linkedin.com/in/jonathan-davidsson
