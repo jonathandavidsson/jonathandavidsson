@@ -16,9 +16,9 @@ I focus on **AI, systems programming, and fullstack development**, and enjoy bui
 * **ML & Data:** `scikit-learn` `NumPy` `Matplotlib`
 
 ### Projects
-* **[mdu]([https://github.com/jonathandavidsson](https://github.com/jonathandavidsson/systemsprogramming/tree/main/mdu))** – Multithreaded Unix `du` clone using POSIX threads, mutexes, and condition variables. `C`
-* **[huffman]([https://github.com/jonathandavidsso](https://github.com/jonathandavidsson/huffman))** – Lossless file compression utility with custom priority queues, binary trees, and bit-level I/O. `C`
-* **[fashion-mnist-classifier](https://github.com/jonathandavidsson)** – Benchmarking k-NN and MLP neural networks on the Fashion-MNIST dataset. `Python`
+* **[mdu](https://github.com/jonathandavidsson/systemsprogramming/tree/main/mdu)** – Multithreaded Unix `du` clone using POSIX threads, mutexes, and condition variables. `C`
+* **[huffman](https://github.com/jonathandavidsson/huffman)** – Lossless file compression utility with custom priority queues, binary trees, and bit-level I/O. `C`
+* **[fashion-mnist-classifier](https://github.com/viceri2003/ML-Assignment)** – Benchmarking k-NN and MLP neural networks on the Fashion-MNIST dataset. `Python`
 * **[othello-ai](https://github.com/jonathandavidsson)** – Game-playing bot using Alpha-Beta pruning and custom heuristic evaluation. `Java`
 
 ---
