@@ -1,37 +1,31 @@
-## Hi, my name is Jonathan! 👋
+# Hi, I'm Jonathan!
 
-Master of Science in Computing Science and Engineering student at Umeå University.
+M.Sc. student in **Computing Science and Engineering** at Umeå University.  
+I focus on **AI, systems programming, and fullstack development**, and enjoy building everything from low-level C utilities to machine learning models.
 
-I'm passionate about Artificial Intelligence and  Cyber security. I thrive in collaborative environments and enjoy turning theoretical computer science concepts into practical, real-world software.
+---
 
-Currently
+### Currently
+* Studying Computing Science and Engineering at Umeå University
+* Building systems-level and AI projects in C, Python, and Java
+* Looking for a **Summer 2027 Software Engineering Internship**
 
-Pursuing a Master of Science in Computing Science and Engineering (Civilingenjör) at Umeå University (Expected graduation: June 2029)
+### Tech Stack & Tools
+* **Languages:** `C` `Python` `Java` `JavaScript` `SQL` `HTML/CSS`
+* **Systems & Tools:** `Linux` `Git` `GitHub` `VS Code` `LaTeX`
+* **ML & Data:** `scikit-learn` `NumPy` `Matplotlib`
 
-Looking for a summer internship
+### Projects
+* **[mdu](https://github.com/jonathandavidsson)** – Multithreaded Unix `du` clone using POSIX threads, mutexes, and condition variables. `C`
+* **[huffman](https://github.com/jonathandavidsson)** – Lossless file compression utility with custom priority queues, binary trees, and bit-level I/O. `C`
+* **[fashion-mnist-classifier](https://github.com/jonathandavidsson)** – Benchmarking k-NN and MLP neural networks on the Fashion-MNIST dataset. `Python`
+* **[othello-ai](https://github.com/jonathandavidsson)** – Game-playing bot using Alpha-Beta pruning and custom heuristic evaluation. `Java`
 
-Tech Stack & Tools
+---
 
-Languages: C, Java, Python, JavaScript, SQL, HTML, CSS
+### Contact Me
+I'm open to internship opportunities and interesting software projects.
 
-System & Tools: Linux/Unix, Git, GitHub, VS Code, LaTeX
-
-Libraries & Focus: POSIX Threads, Scikit-learn, Data Structures & Algorithms
-
-Projects
-
-mdu — Multithreaded clone of the Unix du utility using POSIX threads, mutexes, and condition variables. C
-
-huffman — Lossless file compression and decompression tool implementing Huffman coding with custom priority queues and binary trees. C
-
-ml-image-classifier — Machine learning image classifier benchmarking k-NN and MLP neural networks on the Fashion-MNIST dataset. Python
-
-Contact Me
-
-I'm always open to summer internships, collaborations, and interesting software projects.
-
-Email: jondav03@gmail.com
-
-Website: jonathandavidsson.github.io
-
-LinkedIn: linkedin.com/in/jonathan-davidsson
+* **Email:** [jondav03@gmail.com](mailto:jondav03@gmail.com)
+* **Website:** [jonathandavidsson.github.io](https://jonathandavidsson.github.io)
+* **LinkedIn:** [linkedin.com/in/ditt-namn](https://linkedin.com/in/ditt-namn)
