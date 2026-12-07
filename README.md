@@ -8,7 +8,7 @@ I focus on **AI, systems programming, and fullstack development**, and enjoy bui
 ### Currently
 * Studying Computing Science and Engineering at Umeå University
 * Building systems-level and AI projects in C, Python, and Java
-* Looking for a **Summer 2027 Software Engineering Internship**
+* Looking for a **Summer 2027 Internship**
 
 ### Tech Stack & Tools
 * **Languages:** `C` `Python` `Java` `JavaScript` `SQL` `HTML/CSS`
