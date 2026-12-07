@@ -13,7 +13,6 @@ I focus on **AI, systems programming, and fullstack development**, and enjoy bui
 ### Tech Stack & Tools
 * **Languages:** `C` `Python` `Java` `JavaScript` `SQL` `HTML/CSS`
 * **Systems & Tools:** `Linux` `Git` `GitHub` `VS Code` `LaTeX`
-* **ML & Data:** `scikit-learn` `NumPy` `Matplotlib`
 
 ### Projects
 * **[mdu](https://github.com/jonathandavidsson/systemsprogramming/tree/main/mdu)** – Multithreaded Unix `du` clone using POSIX threads, mutexes, and condition variables. `C`
